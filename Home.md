@@ -11,7 +11,7 @@ https://www.figma.com/file/Au2ybJxECoYeh2mIgg9KFs/Untitled?type=design&node-id=0
 # How to Design?
 File type icons indicate specific files or file formats.
 
-<P> <img src=https://user-images.githubusercontent.com/6630660/251990071-118fc610-a959-4d88-a1d1-366bab37c8d9.png width=1771 height=1555>  </P> 
+<P> <img src=https://user-images.githubusercontent.com/6630660/251990071-118fc610-a959-4d88-a1d1-366bab37c8d9.png>  </P> 
 
 Multicolor file type icons look best at 16, 48, and 96 pixel sizes in most Microsoft UIs.
 
@@ -22,7 +22,7 @@ https://fluent2.microsoft.design/iconography
 # How to Create *.ico File?
 
 1. Select what you want to export frame
-![](https://user-images.githubusercontent.com/6630660/251745910-0637fb1a-e674-44b3-acc6-31a7a281343d.png)
+<P> <img src=https://user-images.githubusercontent.com/6630660/251745910-0637fb1a-e674-44b3-acc6-31a7a281343d.png width=177.1 height=155.5>  </P>
 
 2. We recommend you use greenfish icon editor to create *.ico file.It is open source and free You can download it from here 
 
