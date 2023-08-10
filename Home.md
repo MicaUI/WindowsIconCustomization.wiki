@@ -30,7 +30,7 @@ http://greenfishsoftware.org/gfie.php#apage
 
 
 3. Open png file in Gfie, click on add button to create other size resources
-<P> <img src=https://user-images.githubusercontent.com/6630660/251746366-337f1902-d92d-43ab-87de-9d60555ad818.png width=613 height=425>  </P>
+<P> <img src=https://user-images.githubusercontent.com/6630660/251746366-337f1902-d92d-43ab-87de-9d60555ad818.png width=490 height=340>  </P>
 
 4. File>Save as...，in dialog，select the file type as *.ico
 
