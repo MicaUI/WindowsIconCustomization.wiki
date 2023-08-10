@@ -64,6 +64,9 @@ https://medium.com/microsoft-design/the-ripple-effect-expanding-our-icon-design-
 
 https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-5e70e25e5416
 
+### Hands
+
+
 
 # File type icons
 
