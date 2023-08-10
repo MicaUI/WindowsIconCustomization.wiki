@@ -30,9 +30,9 @@ If the icon has a rectangular background that is not part of the brand, the icon
 
 ![Evaluate2](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f70fc717-6d90-4cae-af82-886367a4545a)
 
-## 3. How to Design an FDS App Icon
+## 3. Design Principles of Redesign Icon
 
-### 3.1. Preserve original brand identity
+Preserve original brand identity
 
 - Color scheme
 
@@ -44,7 +44,7 @@ The shape of the Logo is also one of the important parts of the Logo and should 
 
 - At least one of them should be kept to ensure the association with the source icon
 
-### 3.2. Best Reference
+## 4. Best Reference
 
 These icons are from Office design team
 
@@ -64,9 +64,11 @@ https://medium.com/microsoft-design/the-ripple-effect-expanding-our-icon-design-
 
 https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-5e70e25e5416
 
-### 3.3 Hands
+## 4. Hands
 
-## 4. Evaluate redrawn icons vs original icons
+### 4.1. Determine the framework
+
+## 5. Evaluate redrawn icons vs original icons
 
 - Is the icon self-explanatory and concisely expresses what the app does?
 
