@@ -32,7 +32,7 @@ If the icon has a rectangular background that is not part of the brand, the icon
 
 ## How to Design an FDS App Icon
 
-### Preserve original brand identity
+### 1. Preserve original brand identity
 
 1. Color scheme
 
@@ -44,7 +44,7 @@ The shape of the Logo is also one of the important parts of the Logo and should 
 
 3. At least one of them should be kept to ensure the association with the source icon
 
-### Best Reference
+### 2. Best Reference
 
 These icons are from Office design team
 
