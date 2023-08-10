@@ -30,6 +30,22 @@ If the icon has a rectangular background that is not part of the brand, the icon
 
 ![Evaluate2](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f70fc717-6d90-4cae-af82-886367a4545a)
 
+## How to Design an FDS App Icon
+
+### Preserve original brand identity
+
+1. Color scheme
+
+This is one of the most important parts of the brand image. Prioritize keeping the original brand color scheme, and then consider redrawing it in FDS style
+
+2. Shape
+
+The shape of the Logo is also one of the important parts of the Logo and should be kept as completely as possible
+
+3. At least one of them should be kept to ensure the association with the source icon
+
+### Best Reference
+
 
 
 
