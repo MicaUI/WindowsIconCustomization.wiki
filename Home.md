@@ -22,7 +22,7 @@ https://fluent2.microsoft.design/iconography
 # How to Create *.ico File?
 
 1. Select what you want to export frame
-<P> <img src=https://user-images.githubusercontent.com/6630660/251745910-0637fb1a-e674-44b3-acc6-31a7a281343d.png width=354.2 height=311>  </P>
+<P> <img src=https://user-images.githubusercontent.com/6630660/251745910-0637fb1a-e674-44b3-acc6-31a7a281343d.png width=531.3 height=466.5>  </P>
 
 2. We recommend you use greenfish icon editor to create *.ico file.It is open source and free You can download it from here 
 
