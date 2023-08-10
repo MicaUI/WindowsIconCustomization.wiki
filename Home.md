@@ -11,7 +11,7 @@ https://www.figma.com/file/Au2ybJxECoYeh2mIgg9KFs/Untitled?type=design&node-id=0
 # How to Design?
 File type icons indicate specific files or file formats.
 
-<P> <img src=https://user-images.githubusercontent.com/6630660/251990071-118fc610-a959-4d88-a1d1-366bab37c8d9.png width=177.1 height=155.5>  </P> 
+<P> <img src=https://user-images.githubusercontent.com/6630660/251990071-118fc610-a959-4d88-a1d1-366bab37c8d9.png width=1771 height=1555>  </P> 
 
 Multicolor file type icons look best at 16, 48, and 96 pixel sizes in most Microsoft UIs.
 
