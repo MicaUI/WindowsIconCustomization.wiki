@@ -22,6 +22,8 @@ When scaling product icons larger than 48 pixels, use the full-fidelity icon and
 
 ## Evaluate existing icons
 
+![33333333333](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/e53db65a-cf4c-4b63-9861-776d35997498)
+
 # File type icons
 
 ## Guide From Fluent Design System 2
