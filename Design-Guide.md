@@ -68,6 +68,19 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ## Evaluate redrawn icons vs original icons
 
+- Is the icon self-explanatory and concisely expresses what the app does?
+
+- Does the icon maintain the association with the brand, maintain - rather than break people's impression of the brand?
+
+- Does the icon look good in all areas - taskbar, start menu, application list, file explorer, application title bar (if modifiable)?
+
+- Whether the icons perform well in both dark and light modes - including the title bar, taskbar, start menu, file explorer, especially in the case of the default wallpaper must meet the contrast requirements.
+
+- Does the icon perform well at all sizes - from 16x16 to 256x256
+
+![Evaluate Final](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/66b1a18d-c3a9-4bc1-8982-ff7ed116d35e)
+
+
 # File type icons
 
 ## Guide From Fluent Design System 2
