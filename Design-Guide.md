@@ -50,6 +50,10 @@ These icons are from Office design team
 
 ![](https://camo.githubusercontent.com/cdc86f37e7a650263e502d9cfdef6c42b883c87d2bfe71a3999a9704a247358b/68747470733a2f2f666c75656e74322e6d6963726f736f66742e64657369676e2f6173736574732f696d672f69636f6e6f6772617068792f64657369676e6c616e67756167652d69636f6e6f6772617068792d70726f647563742d69636f6e732d30312e77656270)
 
+More info:
+
+https://medium.com/microsoft-design/redesigning-the-office-app-icons-to-embrace-a-new-world-of-work-91d72608ee8f
+
 These icons are from the Windows design team
 
 ![](https://miro.medium.com/v2/resize:fit:1254/format:webp/1*xYcAPCFy1qXxrWYreqjPcg.png)
