@@ -46,7 +46,17 @@ The shape of the Logo is also one of the important parts of the Logo and should 
 
 ### Best Reference
 
+These icons are from Office design team
 
+These icons are from the Windows design team
+
+![](https://miro.medium.com/v2/resize:fit:1254/format:webp/1*xYcAPCFy1qXxrWYreqjPcg.png)
+
+More info:
+
+https://medium.com/microsoft-design/the-ripple-effect-expanding-our-icon-design-system-74b4d916b7a4
+
+https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-5e70e25e5416
 
 
 # File type icons
