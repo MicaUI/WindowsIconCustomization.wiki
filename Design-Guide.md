@@ -22,7 +22,10 @@ When scaling product icons larger than 48 pixels, use the full-fidelity icon and
 
 ## Evaluate existing icons
 
-![33333333333](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/e53db65a-cf4c-4b63-9861-776d35997498)
+Not all icons need to be redrawn, only some icons that seriously deviate from the FDS style need to be redrawn. For example, in the picture below, Adobe series application icons do not perform well on the dark taskbar. The background brightness of the icon is too close to the brightness of the taskbar itself on the dark wallpaper, and it is impossible to distinguish it. It is necessary to redraw it. Whereas the Autodesk family of icons works well in the taskbar.
+
+![Evaluate](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b13fb2a2-4df1-478d-8cfd-428a0d0331e1)
+
 
 # File type icons
 
