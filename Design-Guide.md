@@ -1,6 +1,6 @@
 # App Icons 
 
-## Guide From Fluent Design System 2
+## 1. Guide From Fluent Design System 2
 
 Product launch icons represent Microsoft apps. Their primary role is to identify a Microsoft capability and the collaboration and productivity it enables. They can also allow people to take an action, like buying, downloading, or launching the app.
 
@@ -8,19 +8,19 @@ These icons draw a connection to our Microsoft brand, but they do not represent 
 
 ![iconography product icons](https://fluent2.microsoft.design/assets/img/iconography/designlanguage-iconography-product-icons-01.webp)
 
-### Scaling down
+### 1.1. Scaling down
 
 As the product icons scale below 48 pixels, they simplify in detail in favor of readability. Use icons at specific sizes, instead of scaling them, to create pixel-perfect results.
 
 ![iconography product icons](https://fluent2.microsoft.design/assets/img/iconography/designlanguage-iconography-product-icons-02.webp)
 
-### Scaling up
+### 1.2. Scaling up
 
 When scaling product icons larger than 48 pixels, use the full-fidelity icon and scale by factors of four, (48, 64, 96…). Scaling to 4x the base icon, i.e. 48 pixels to 192 pixels, ensures pixel perfection.
 
 ![](https://fluent2.microsoft.design/assets/img/iconography/designlanguage-iconography-product-icons-03.webp)
 
-## Evaluate existing icons
+## 2. Evaluate existing icons
 
 Not all icons need to be redrawn, only some icons that seriously deviate from the FDS style need to be redrawn. For example, in the picture below, Adobe series application icons do not perform well on the dark taskbar. The background brightness of the icon is too close to the brightness of the taskbar itself on the dark wallpaper, and it is impossible to distinguish it. It is necessary to redraw it. Whereas the Autodesk family of icons works well in the taskbar.
 
@@ -30,21 +30,21 @@ If the icon has a rectangular background that is not part of the brand, the icon
 
 ![Evaluate2](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f70fc717-6d90-4cae-af82-886367a4545a)
 
-## How to Design an FDS App Icon
+## 3. How to Design an FDS App Icon
 
-### 1. Preserve original brand identity
+### 3.1. Preserve original brand identity
 
-1. Color scheme
+- Color scheme
 
 This is one of the most important parts of the brand image. Prioritize keeping the original brand color scheme, and then consider redrawing it in FDS style
 
-2. Shape
+- Shape
 
 The shape of the Logo is also one of the important parts of the Logo and should be kept as completely as possible
 
-3. At least one of them should be kept to ensure the association with the source icon
+- At least one of them should be kept to ensure the association with the source icon
 
-### 2. Best Reference
+### 3.2. Best Reference
 
 These icons are from Office design team
 
@@ -64,9 +64,9 @@ https://medium.com/microsoft-design/the-ripple-effect-expanding-our-icon-design-
 
 https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-5e70e25e5416
 
-### 3. Hands
+### 3.3 Hands
 
-## Evaluate redrawn icons vs original icons
+## 4. Evaluate redrawn icons vs original icons
 
 - Is the icon self-explanatory and concisely expresses what the app does?
 
