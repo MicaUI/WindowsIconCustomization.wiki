@@ -1,6 +1,7 @@
 Welcome to the WindowsIconCustomization wiki!
 
 # How to Join
+Please fork the repository and modify it, then submit a PR
 
 # Figma File
 
