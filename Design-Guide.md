@@ -20,6 +20,8 @@ When scaling product icons larger than 48 pixels, use the full-fidelity icon and
 
 ![](https://fluent2.microsoft.design/assets/img/iconography/designlanguage-iconography-product-icons-03.webp)
 
+## Assess whether existing product icons match the Fluent Design System app icon requirements
+
 # File type icons
 
 ## Guide From Fluent Design System 2
