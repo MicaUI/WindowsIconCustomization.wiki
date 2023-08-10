@@ -1,6 +1,6 @@
-# Guide From Fluent Design System 2
+# Product launch icons 
 
-## Product launch icons
+## Guide From Fluent Design System 2
 
 Product launch icons represent Microsoft apps. Their primary role is to identify a Microsoft capability and the collaboration and productivity it enables. They can also allow people to take an action, like buying, downloading, or launching the app.
 
@@ -20,7 +20,9 @@ When scaling product icons larger than 48 pixels, use the full-fidelity icon and
 
 ![](https://fluent2.microsoft.design/assets/img/iconography/designlanguage-iconography-product-icons-03.webp)
 
-## File type icons
+# File type icons
+
+## Guide From Fluent Design System 2
 
 File type icons indicate specific files or file formats.
 
