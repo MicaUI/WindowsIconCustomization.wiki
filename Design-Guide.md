@@ -26,6 +26,12 @@ Not all icons need to be redrawn, only some icons that seriously deviate from th
 
 ![Evaluate](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b13fb2a2-4df1-478d-8cfd-428a0d0331e1)
 
+If the icon has a rectangular background that is not part of the brand, the icon should be redrawn because the rectangular background shrinks the main image of the brand, making it appear too small on the taskbar.
+
+![Evaluate2](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f70fc717-6d90-4cae-af82-886367a4545a)
+
+
+
 
 # File type icons
 
