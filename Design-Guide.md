@@ -78,9 +78,9 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 - Does the icon perform well at all sizes - from 16x16 to 256x256
 
-If all modified versions are not complete and surpass the blueprint in at least most cases, please continue to modify, or continue to use the original icon.
-
 ![Evaluate Final](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/66b1a18d-c3a9-4bc1-8982-ff7ed116d35e)
+
+If all modified versions are not complete and surpass the blueprint in at least most cases, please continue to modify, or continue to use the original icon.
 
 
 # File type icons
