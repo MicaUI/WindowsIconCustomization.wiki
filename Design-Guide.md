@@ -66,7 +66,7 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ### 3. Hands
 
-
+## Evaluate redrawn icons vs original icons
 
 # File type icons
 
