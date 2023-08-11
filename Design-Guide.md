@@ -74,6 +74,9 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ### 4.4 Reference to Existing Works
 
+- https://dribbble.com/
+- https://www.deviantart.com/
+
 ### 4.5. Create Frame (for series products)
 
 ## 5. Evaluate redrawn icons vs original icons
