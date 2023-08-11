@@ -86,6 +86,8 @@ Please fully try all the possibilities you can think of
 
 Please don't be limited to the Fluent style, perhaps various styles can give you different inspirations.
 
+![showing_photoshop](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/1f7829bf-c499-4b86-94d7-566743df8865)
+
 You can find very good quality icon references from two places:
 
 - https://dribbble.com/
