@@ -74,12 +74,16 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ### 4.4 Reference to Existing Works
 
+Please don't be limited to the Fluent style, perhaps various styles can give you different inspirations.
+
 You can find very good quality icon references from two places:
 
 - https://dribbble.com/
 - https://www.deviantart.com/
 
-### 4.5. Create Frame (for series products)
+### 4.5 Fully Try
+
+### 4.6. Create Frame (for series products)
 
 ## 5. Evaluate redrawn icons vs original icons
 
