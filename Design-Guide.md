@@ -66,7 +66,11 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ## 4. Hands
 
-### 4.1. Determine the framework
+### 4.1 Fully Try
+
+### 4.2 Reference to Existing Works
+
+### 4.3. Create Frame (for series products)
 
 ## 5. Evaluate redrawn icons vs original icons
 
