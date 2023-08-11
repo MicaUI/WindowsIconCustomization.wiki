@@ -74,6 +74,8 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ### 4.4 Reference to Existing Works
 
+You can find very good quality icon references from two places:
+
 - https://dribbble.com/
 - https://www.deviantart.com/
 
