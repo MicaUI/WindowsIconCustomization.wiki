@@ -80,6 +80,8 @@ We can get inspiration from historical icons, and we can also get the direction 
 
 Please fully try all the possibilities you can think of
 
+![PS try](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/fb154850-a1c0-40bc-8089-c130183d94f0)
+
 ### 4.4 Reference to Existing Works
 
 Please don't be limited to the Fluent style, perhaps various styles can give you different inspirations.
