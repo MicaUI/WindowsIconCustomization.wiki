@@ -74,7 +74,7 @@ Please try to use the app you want to redraw the icon at least once, you should 
 
 We can get inspiration from historical icons, and we can also get the direction of the brand from historical development
 
-![AutoCad-Logo-history](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/bd5159eb-6a90-4d09-82e0-441735ced40b)
+![Photoshop_Icons_Through_the_Years](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/43babde2-00e5-4628-a3a3-f04ae2a3a599)
 
 ### 4.3 Fully Try
 
