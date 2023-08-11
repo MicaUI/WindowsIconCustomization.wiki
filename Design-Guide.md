@@ -68,9 +68,17 @@ https://medium.com/microsoft-design/iconic-icons-designing-the-world-of-windows-
 
 ### 4.1 Understand the product
 
+Please try to use the app you want to redraw the icon at least once, you should at least know what it does
+
 ### 4.2 View The Product's History Icon
 
+We can get inspiration from historical icons, and we can also get the direction of the brand from historical development
+
+![AutoCad-Logo-history](https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/bd5159eb-6a90-4d09-82e0-441735ced40b)
+
 ### 4.3 Fully Try
+
+Please fully try all the possibilities you can think of
 
 ### 4.4 Reference to Existing Works
 
@@ -82,6 +90,8 @@ You can find very good quality icon references from two places:
 - https://www.deviantart.com/
 
 ### 4.5 Fully Try
+
+Maybe you have a new inspiration now, please fully try all the possibilities you can think of
 
 ### 4.6. Create Frame (for series products)
 
