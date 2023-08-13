@@ -84,7 +84,7 @@
 | Unity | *.unitypackage |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b16c96ec-311b-40d2-b7db-608026e19436 width=64 height=64>  </P>
 | Houdini | *.houdini | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ee5509e8-2ffb-4b6c-a469-c7dac98db40a width=64 height=64>  </P>
 
-Android Type Icon
+# Android Type Icon
 
 | App Name  | File Type Name  | Icon |
 | ------------- | ------------- | ------------- |
