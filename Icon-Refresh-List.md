@@ -70,7 +70,7 @@
 ## macOS
 
 | File Type Name  | Icon | File Type Name  | Icon |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |------------- |
 | *.dmg | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f3df5055-f72c-4acc-b6ee-891d76814e79 width=64 height=64>  </P> | *.pkg | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/509f01f1-0993-4235-8f80-b3ce51684c2d width=64 height=64>  </P> |
 
 ## Xcode
