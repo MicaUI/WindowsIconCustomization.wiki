@@ -69,20 +69,20 @@
 
 ## macOS
 
-| File Type Name  | Icon | File Type Name  | Icon |
+| File Type | Icon | File Type | Icon |
 | ------------- | ------------- | ------------- |------------- |
 | *.dmg | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f3df5055-f72c-4acc-b6ee-891d76814e79 width=64 height=64>  </P> | *.pkg | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/509f01f1-0993-4235-8f80-b3ce51684c2d width=64 height=64>  </P> |
 
 ## Xcode
 
-| File Type Name  | Icon | File Type Name  | Icon | File Type Name  | Icon |
+| File Type | Icon | File Type | Icon | File Type | Icon |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |
 |*.xcodeproj | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f0d96508-e2ee-4706-a0b0-0fba41601e58 width=64 height=64>  </P> | Xcodworkspace | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/0f08b33c-b3e8-4e59-82ed-13e5a89afd90 width=64 height=64>  </P> | *.sdef | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/56ee4c94-94db-48b8-8cb6-f8a853c3fc40 width=64 height=64>  </P>|
 |Xcodearchive | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b718a3c1-476e-455d-bbbc-53d002b42796 width=64 height=64>  </P>|*.storyboard | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/9783a32d-2953-45da-88e8-7febe7525605 width=64 height=64>  </P>
 
 # File Type Icon
 
-| App Name  | File Type Name  | Icon |
+| App Name  | File Type | Icon |
 | ------------- | ------------- | ------------- |
 | Figma | *.fig  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5bd0ad70-5f7f-427c-89a6-7c986ced0a39 width=64 height=64>  </P>|
 | Keyshot | *.ksp  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ceb26172-11ef-4063-a8b1-bcf8d5db8549 width=64 height=64>  </P>|
@@ -94,6 +94,6 @@
 
 # Android Type Icon
 
-| File Type Name  | Icon | File Type Name  | Icon |
+| File Type | Icon | File Type | Icon |
 | ------------- | ------------- | ------------- | ------------- |
 *.apk | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/500e2b0e-aa81-45e5-94a8-7e7877ebebe9 width=64 height=64>  </P> |*.aab | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/2a2e1555-1d4e-4fa9-ab5e-33fce5c283a2 width=64 height=64>  </P> |
