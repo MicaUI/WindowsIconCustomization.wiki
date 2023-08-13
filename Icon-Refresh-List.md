@@ -80,7 +80,7 @@
 | ------------- | ------------- |------------- |------------- |
 |*.xcodeproj | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f0d96508-e2ee-4706-a0b0-0fba41601e58 width=64 height=64>  </P> | Xcodworkspace | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/0f08b33c-b3e8-4e59-82ed-13e5a89afd90 width=64 height=64>  </P>
 |Xcodearchive | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b718a3c1-476e-455d-bbbc-53d002b42796 width=64 height=64>  </P>|*.storyboard | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/9783a32d-2953-45da-88e8-7febe7525605 width=64 height=64>  </P>
-| *.sdef | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/56ee4c94-94db-48b8-8cb6-f8a853c3fc40 width=64 height=64>  </P>|  | <P> <img src= width=64 height=64>  </P>
+| *.sdef | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/56ee4c94-94db-48b8-8cb6-f8a853c3fc40 width=64 height=64>  </P>|  | 
 
 # File Type Icon
 
