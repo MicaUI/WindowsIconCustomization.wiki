@@ -82,14 +82,11 @@
 
 # File Type Icon
 
-| App Name  | File Type | Icon |
-| ------------- | ------------- | ------------- |
-| Figma | *.fig  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5bd0ad70-5f7f-427c-89a6-7c986ced0a39 width=64 height=64>  </P>|
-| Keyshot | *.ksp  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ceb26172-11ef-4063-a8b1-bcf8d5db8549 width=64 height=64>  </P>|
-| Rhino | *.3dm  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/0304a1e3-d480-49cf-9a4a-cf88f132c45b width=64 height=64>  </P>|
-| | *.gh | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/7d181b0e-a1fe-4b14-9bf7-fbba862fe00c width=64 height=64>  </P>|
-| | *.gha | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/a06945c4-950c-4035-a001-55c4ad2233ee width=64 height=64>  </P>
-| Unity | *.unitypackage |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b16c96ec-311b-40d2-b7db-608026e19436 width=64 height=64>  </P>
+| App Name  | File Type | Icon | App Name  | File Type | Icon |
+| ------------- | ------------- | ------------- |------------- | ------------- |------------- |
+| Figma | *.fig  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5bd0ad70-5f7f-427c-89a6-7c986ced0a39 width=64 height=64>  </P>| Rhino | *.3dm  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/0304a1e3-d480-49cf-9a4a-cf88f132c45b width=64 height=64>  </P>|
+| Keyshot | *.ksp  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ceb26172-11ef-4063-a8b1-bcf8d5db8549 width=64 height=64>  </P>| | *.gh | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/7d181b0e-a1fe-4b14-9bf7-fbba862fe00c width=64 height=64>  </P>|
+| Unity | *.unitypackage |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/b16c96ec-311b-40d2-b7db-608026e19436 width=64 height=64>  </P> | | *.gha | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/a06945c4-950c-4035-a001-55c4ad2233ee width=64 height=64>  </P>
 | Houdini | *.houdini | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ee5509e8-2ffb-4b6c-a469-c7dac98db40a width=64 height=64>  </P>
 
 # Android Type Icon
