@@ -99,6 +99,8 @@
 
 ## Windows Blue Dark Mode
 
+A total of sixteen icons
+
 | Folder | Desktop | Documents | Downloads | Collections | Games | Background | … |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f0bbdbe4-4313-47ea-91e7-a12dca389e04 width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5933a806-4d46-4072-8dcf-92c0d5b9eabc width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5207ea63-d904-4e4e-9f63-66e9b2a11bb2 width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/cbd4f6bf-93d0-436e-82e8-6ef258b970f1 width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/e52d434e-d80e-4c67-8b23-eca4a1a21f60 width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/977eb4d0-f656-4676-a597-abc83ae30811 width=64 height=64>  </P> |<P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/e3541660-2ec4-4034-b12b-c37d6e318de1 width=64 height=64>  </P> | … |
