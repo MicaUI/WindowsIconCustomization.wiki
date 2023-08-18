@@ -109,8 +109,8 @@ A total of 16 icons
 
 | Light/Dark Mode | Windows | Windwos Spotlight | Beam | Catch | Sunrise | Fluent |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Light Mode |  | 1 | 1 |  |  | 1 | 1 |
-| Dark Mode |  | 1 |  | 1 | 1 | | |
+| Light Mode | 1 | 1 | 1 |  |  | 1 | 1 |
+| Dark Mode | 1 |  |  | 1 | 1 | | |
 
 ## Colorful
 
