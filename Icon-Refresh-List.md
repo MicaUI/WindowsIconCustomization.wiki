@@ -109,8 +109,8 @@ A total of 16 icons
 
 | Light/Dark Mode | Windows | Windwos Spotlight | Beam | Catch | Sunrise | Fluent |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Light Mode | 1 | 1 | 1 |  |  | 1 | 1 |
-| Dark Mode | 1 |  |  | 1 | 1 | | |
+| Light Mode | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> | <P> <img src= width=64 height=64>  </P>  |  |  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/ae5b2e10-ad82-4d33-a835-53573d17d176 width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/1f727865-d31f-40d6-ae3a-010236337a67 width=64 height=64> </P> |
+| Dark Mode | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5ce76788-66fb-4e74-997c-32c52a8516d0 width=64 height=64> </P>  |  |  |  <P> <img src= width=64 height=64>  </P> |  <P> <img src= width=64 height=64>  </P>  | | |
 
 ## Colorful
 
