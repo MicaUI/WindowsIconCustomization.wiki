@@ -105,6 +105,6 @@
 
 ## Colorful
 
-| Windows Blue Light | Oringe | Pink | Blue pink | Purpose Red | Purpose | Cyan Blue |
+| Windows Blue Light | Oringe | Pink | Blue pink | Purple Red | Purple | Cyan Blue |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/30c2bab5-d0b7-4e6d-bc18-a37ba123b5be width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/8654a60b-31b7-4605-ab2e-e9adc48329de width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/a3929662-bbfe-4c50-9a45-e586a5d80e44 width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/00f3523f-18a8-468b-be76-b05cc6c69349 width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/1e636e72-a9ac-4dff-91d9-59010ecc751a width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/c9aa4d66-4516-4dd6-9798-c106b8a7c76d width=64 height=64>  </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/163c0f33-f822-4ec7-8092-5d4ec9e03bd6 width=64 height=64> </P> |
