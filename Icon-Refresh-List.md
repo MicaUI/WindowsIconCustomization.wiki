@@ -109,7 +109,7 @@ A total of 16 icons
 
 | Mode | Windows | Windwos Spotlight | Beam | Catch | Sunrise | Fluent |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Light Mode | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> |  |  |  | <P> <img src= width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/a6b10ba9-a5d9-466f-ac7e-ebcce9583f9c width=64 height=64> </P> |
+| Light Mode | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f57f7e77-9542-4626-ae66-cb39f94e14cd width=64 height=64> </P> |  |  | <P> <img src= width=64 height=64> </P> | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/a6b10ba9-a5d9-466f-ac7e-ebcce9583f9c width=64 height=64> </P> |
 | Dark Mode | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/5ce76788-66fb-4e74-997c-32c52a8516d0 width=64 height=64> </P>  |  | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/22cf07e1-43a5-4500-8637-bafc64655ec9 width=64 height=64> </P> |  <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/52c9bd6d-4ebc-4bd3-9753-d47800b1a70d width=64 height=64>  </P>  | | | |
 
 ## Colorful
