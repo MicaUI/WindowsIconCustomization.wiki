@@ -45,6 +45,12 @@ and do it as it said
 
 In order to use this set of icons, you need to manually replace imageres.dll.mun and shell32.dll.mun
 
+Their paths are 
+
+`%systemroot%\system32\imageres.dll`
+`%systemroot%\system32\Shell32.dll`
+
+
 1. You need to manually take ownership of these files, and then obtain read, write and delete permissions
 
 2. Copy it to the user folder to modify, replace the icon assets in the dll file. You can do this with software like Green Fish Icon Editor or Resources Hacker.
