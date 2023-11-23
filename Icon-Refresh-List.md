@@ -65,6 +65,20 @@
 
 *.rvt | <P> <img src= width=64 height=64>  </P> |
 
+
+# Visual Studio/Visual Studio Code Type Icon
+
+| File Type | Icon | File Type | Icon |
+| ------------- | ------------- | ------------- |------------- |
+| *.hlsl | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/3a043f4b-c1e5-4d0a-b7bb-22bfa3b36e50 width=64 height=64>  </P> | *.glsl | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/f9fcd79b-4ae0-4880-8a5f-6401a7b0abac width=64 height=64>  </P> |
+
+
+# Windows Tyle Icon
+
+| File Type | Icon | File Type | Icon |
+| ------------- | ------------- | ------------- |------------- |
+| *.html | <P> <img src=https://github.com/MicaUI/WindowsIconCustomization/assets/6630660/dd9bc17e-b091-45c1-9803-016875bc76c2 width=64 height=64>  </P> |
+
 # macOS Type Icon
 
 ## macOS
