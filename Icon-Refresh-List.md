@@ -66,7 +66,7 @@
 *.rvt | <P> <img src= width=64 height=64>  </P> |
 
 
-# Visual Studio/Visual Studio Code Type Icon
+# Visual Studio/Visual Studio Code File Type Icon
 
 | File Type | Icon | File Type | Icon |
 | ------------- | ------------- | ------------- |------------- |
